@@ -1,6 +1,6 @@
-# Perfectly Made Alterations
+# Perfect Fit Alteration
 
-Responsive static business website for clothing alterations and stitching in Paris, Ontario. Based on the public TikTok account @bansalnavpreet. The name is a polished spelling of the existing flyer branding.
+Responsive static business website for clothing alterations and stitching in Paris, Ontario. Based on the public TikTok account @bansalnavpreet. The business name and Instagram handle follow the owner’s corrected branding.
 
 ## Deploy using GitHub and Vercel
 

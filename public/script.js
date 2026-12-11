@@ -51,7 +51,7 @@ form.addEventListener('submit', event => {
   }
   const date = String(data.get('date'));
   const readableDate = date ? new Date(date + 'T12:00:00').toLocaleDateString('en-CA', { dateStyle: 'long' }) : 'Flexible';
-  const message = 'Hi Perfectly Made Alterations! I would like to request an appointment.\n\n' +
+  const message = 'Hi Perfect Fit Alteration! I would like to request an appointment.\n\n' +
     'Name: ' + name + '\nService: ' + data.get('service') + '\nPreferred date: ' + readableDate +
     '\nGarment details: ' + details + '\n\nPlease let me know your availability and pricing. Thank you!';
   preview.value = message;
