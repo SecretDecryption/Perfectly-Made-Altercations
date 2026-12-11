@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="300" viewBox="0 0 360 300">
+<defs><linearGradient id="b" x1="0" x2="1" y2="1"><stop stop-color="#aca29b"/><stop offset="1" stop-color="#544945"/></linearGradient><linearGradient id="f"><stop stop-color="#4e4543"/><stop offset=".45" stop-color="#242325"/><stop offset="1" stop-color="#514a48"/></linearGradient><pattern id="weave" width="5" height="5" patternUnits="userSpaceOnUse"><path d="M0 0 5 5M-2 3 2 7M3-2 7 2" stroke="#a29b94" stroke-width=".6" opacity=".25"/></pattern><pattern id="teeth" width="12" height="10" patternUnits="userSpaceOnUse"><path d="M0 2h12M0 7h12" stroke="#c9baa4" stroke-width="2.7"/></pattern></defs>
+<rect width="360" height="300" fill="url(#b)"/>
+<path d="M60-15 178 27 299-15 375 300H-15Z" fill="url(#f)"/><path d="M60-15 178 27 299-15 375 300H-15Z" fill="url(#weave)"/>
+<path d="m56 0 113 41-38 62L43 61M301 0 190 40l39 62 84-42" fill="#403a39" stroke="#71655d" stroke-width="2"/>
+<rect x="164" y="0" width="32" height="300" fill="#1d1b1c" stroke="#72645a" stroke-width="2"/><rect x="174" y="0" width="12" height="300" fill="url(#teeth)"/>
+<path d="M158 0v300m44-300v300" stroke="#b3a294" stroke-dasharray="2 5" fill="none" opacity=".8"/>
+<rect x="170" y="89" width="20" height="29" rx="4" fill="#b6a58d" stroke="#e1d0b9"/><rect x="176" y="111" width="8" height="28" rx="3" stroke="#c0b19c" stroke-width="3" fill="#514b47"/>
+<path d="m31 190 85-31m-84 37 87-33m210 27-85-31m84 37-87-33" fill="none" stroke="#70675f" stroke-width="2" stroke-dasharray="3 3"/>
+</svg>

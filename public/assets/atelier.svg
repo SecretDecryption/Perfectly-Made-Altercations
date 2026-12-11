@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="860" viewBox="0 0 800 860">
+<defs>
+ <linearGradient id="wall" x1="0" x2="1" y2="1"><stop stop-color="#e3cdb6"/><stop offset=".6" stop-color="#c9a88f"/><stop offset="1" stop-color="#a47b66"/></linearGradient>
+ <linearGradient id="floor" x2="0" y2="1"><stop stop-color="#b89176"/><stop offset="1" stop-color="#8f6753"/></linearGradient>
+ <linearGradient id="pink" x1="0" x2="1" y2=".25"><stop stop-color="#642f3e"/><stop offset=".25" stop-color="#ae626c"/><stop offset=".48" stop-color="#cb8990"/><stop offset=".7" stop-color="#99515c"/><stop offset="1" stop-color="#552a37"/></linearGradient>
+ <linearGradient id="drape" x1="0" x2=".9" y2=".2"><stop stop-color="#623640"/><stop offset=".28" stop-color="#bd8184"/><stop offset=".5" stop-color="#e1aaa2"/><stop offset=".73" stop-color="#a75f65"/><stop offset="1" stop-color="#683540"/></linearGradient>
+ <linearGradient id="gold" x1="0" x2="1" y2="1"><stop stop-color="#8b6542"/><stop offset=".3" stop-color="#e6d2a6"/><stop offset=".65" stop-color="#ba9864"/><stop offset="1" stop-color="#745333"/></linearGradient>
+ <linearGradient id="linen" x1="0" x2="1"><stop stop-color="#967c63"/><stop offset=".45" stop-color="#d3b89a"/><stop offset="1" stop-color="#ad8b70"/></linearGradient>
+ <radialGradient id="light" cx=".2" cy=".1"><stop stop-color="#fff8e6" stop-opacity=".55"/><stop offset="1" stop-color="#fff8e6" stop-opacity="0"/></radialGradient>
+ <pattern id="motif" width="39" height="42" patternUnits="userSpaceOnUse"><path d="M19 7q-8 7 0 15 8-8 0-15m-3 15 3 10 3-10" fill="none" stroke="#e6c49b" stroke-width="1.2" opacity=".85"/><circle cx="19" cy="12" r="1.6" fill="#f1d8ad"/><circle cx="0" cy="0" r="1" fill="#eed0b2"/><circle cx="38" cy="21" r="1" fill="#eed0b2"/></pattern>
+ <pattern id="border" width="28" height="40" patternUnits="userSpaceOnUse"><path d="M0 20 14 5l14 15-14 15ZM4 20 14 9l10 11-10 11Z" stroke="#e0c09b" stroke-width="1.1" fill="none"/><circle cx="14" cy="20" r="3.2" fill="#ddba8d"/><path d="M0 2h28M0 38h28" stroke="#eccba0" stroke-width="1.4"/></pattern>
+ <filter id="shade"><feGaussianBlur stdDeviation="14"/></filter>
+ <filter id="grain"><feTurbulence baseFrequency=".82" numOctaves="3" stitchTiles="stitch" type="fractalNoise"/><feColorMatrix type="saturate" values="0"/><feComponentTransfer><feFuncA type="linear" slope=".12"/></feComponentTransfer><feBlend in="SourceGraphic" mode="multiply"/></filter>
+ <path id="kurta" d="M331 159Q359 157 369 139Q397 162 427 139Q445 157 474 159L520 178 593 334 548 358 493 250 508 647Q400 670 292 647L307 251 252 358 207 334 280 178Z"/>
+ <clipPath id="garment"><use href="#kurta"/></clipPath>
+</defs>
+<rect width="800" height="860" fill="url(#wall)"/>
+<rect x="33" y="31" width="734" height="748" rx="365" fill="#d9bea4" opacity=".38"/>
+<path d="M54 779V393a346 346 0 0 1 692 0v386" fill="none" stroke="#f0d8bd" stroke-width="2" opacity=".8"/>
+<path d="M83 779V393a317 317 0 0 1 634 0v386" stroke="#ac8267" fill="none" stroke-width="1.2" opacity=".5"/>
+<rect width="800" height="860" fill="url(#light)"/>
+<path d="M0 701Q365 683 800 703V860H0Z" fill="url(#floor)"/>
+<ellipse cx="408" cy="726" rx="205" ry="25" fill="#60412d" opacity=".43" filter="url(#shade)"/>
+<g opacity=".75"><path d="M93 0 0 135v89L184 0M315 0 0 505v65L369 0" fill="#fff0d6" opacity=".16"/></g>
+<!-- dress form -->
+<path d="M399 63v17m-22 6h44l-7 56h-30Z" stroke="#917553" stroke-width="1" fill="url(#linen)"/>
+<ellipse cx="399" cy="78" rx="24" ry="8" fill="#b49b75"/>
+<ellipse cx="399" cy="66" rx="12" ry="9" fill="url(#gold)"/>
+<path d="M374 139Q399 159 424 139Q434 158 476 162Q500 187 487 280L470 548H327l-15-268Q299 187 323 162Q365 158 374 139Z" fill="url(#linen)"/>
+<rect x="392" y="642" width="14" height="83" rx="4" fill="url(#gold)"/>
+<path d="M399 718q-11 19-84 26m84-26q12 19 84 26m-84-14v31" fill="none" stroke="#68482f" stroke-width="9" stroke-linecap="round"/>
+<ellipse cx="399" cy="728" rx="16" ry="9" fill="#886747"/>
+<!-- garment -->
+<path d="M330 161Q400 135 474 161l53 24 74 156-47 23-53-103 16 394q-117 24-232-3l15-391-54 103-47-23 74-156Z" fill="#64463a" opacity=".34" transform="translate(7 8)" filter="url(#shade)"/>
+<use href="#kurta" fill="url(#pink)" stroke="#6d3642" stroke-width="2"/>
+<g clip-path="url(#garment)">
+ <rect x="205" y="139" width="390" height="530" fill="url(#motif)" opacity=".93"/>
+ <path d="M312 244Q321 465 312 661M347 201q-12 225-5 469M394 222q11 198-3 455M452 203q-12 233 15 468M475 220q-7 218 15 448" fill="none" stroke="#542a37" opacity=".24" stroke-width="10"/>
+ <path d="M319 236q23 193 12 428m118-431q-11 200 13 433" stroke="#f0b0a6" opacity=".19" stroke-width="7" fill="none"/>
+ <path d="M290 587q110 27 220 0v73H290Z" fill="#85414f" stroke="#edc096" stroke-width="2"/>
+ <path d="M286 596q113 25 229 0v49H286Z" fill="url(#border)"/>
+ <path d="M286 648q114 20 229 0" fill="none" stroke="#e5bf91" stroke-width="4"/>
+ <path d="M215 320 263 343m-53-17 47 24m281-7 47-23m-41 31 46-23" stroke="#e3bc8f" stroke-width="5"/>
+</g>
+<path d="M369 139Q394 176 427 139L440 150Q421 197 399 216 375 198 357 150Z" fill="#6e3742" stroke="#e7b990" stroke-width="2"/>
+<path d="M363 151q17 36 36 52 20-18 35-52M384 182l15 12 15-12" fill="none" stroke="#eed0a2" stroke-width="2.5"/>
+<path d="M399 214v60" stroke="#e6b78b" stroke-width="1.5"/><g fill="#ebc6a0"><circle cx="399" cy="227" r="2.8"/><circle cx="399" cy="242" r="2.8"/><circle cx="399" cy="257" r="2.8"/></g>
+<!-- flowing fabric -->
+<path d="M479 160Q509 175 529 209 554 293 611 401 651 470 641 552 627 635 690 701 629 738 558 702 495 668 513 578 529 485 487 414 443 334 452 245Z" fill="url(#drape)" stroke="#8e4655" stroke-width="2"/>
+<path d="M481 170q-45 110 9 235 57 111 42 186-17 69 43 111M514 199q-18 83 38 194 43 91 37 154-12 96 63 161" fill="none" stroke="#f4c7b8" stroke-opacity=".3" stroke-width="4"/>
+<path d="M479 170Q450 244 471 320 497 402 529 470 552 522 539 593 530 665 584 709M526 206q31 97 78 188 41 84 30 149-13 89 53 156" stroke="#e8c399" stroke-width="4" fill="none"/>
+<path d="M479 170Q450 244 471 320 497 402 529 470 552 522 539 593 530 665 584 709" stroke="#81434b" stroke-width="1.2" fill="none" stroke-dasharray="2 7"/>
+<path d="M554 694q67 39 132 4" fill="none" stroke="#e9c397" stroke-width="5"/>
+<!-- table and tailoring tools -->
+<path d="M0 768Q116 728 206 739T370 768V860H0Z" fill="#d1b096" stroke="#ad886e"/>
+<path d="M0 803q114-56 210-31l124 88H0" fill="#a35e61"/>
+<path d="M0 813q95-46 190-31l101 78M0 836q105-31 192-30l82 54" fill="none" stroke="#e4ad9a" stroke-width="3" opacity=".57"/>
+<g transform="translate(130 733) rotate(-18)">
+<ellipse cx="0" cy="55" rx="60" ry="10" fill="#73523d" opacity=".3"/>
+<path d="M-29 30 80-80 17 4-5 39M18 30-56-74-4 5 33 35" stroke="#9d7950" stroke-width="8" stroke-linejoin="round" fill="url(#gold)"/>
+<path d="M77-79 17 6M-54-73-2 7" stroke="#e8d2a4" stroke-width="2"/>
+<ellipse cx="-28" cy="38" rx="23" ry="17" stroke="url(#gold)" stroke-width="8" fill="none" transform="rotate(-23 -28 38)"/>
+<ellipse cx="28" cy="38" rx="23" ry="17" stroke="url(#gold)" stroke-width="8" fill="none" transform="rotate(23 28 38)"/>
+<circle cx="3" cy="8" r="6" fill="#b79160" stroke="#684a31" stroke-width="2"/></g>
+<g transform="translate(706 732) rotate(20)">
+<rect x="-22" y="-35" width="44" height="75" rx="8" fill="#b59a79"/><ellipse cy="-35" rx="26" ry="8" fill="#dbc3a5"/><ellipse cy="40" rx="26" ry="8" fill="#9e7f60"/><ellipse cy="-35" rx="9" ry="3" fill="#755940"/>
+<path d="M-20-26h40m-40 6h40m-40 6h40m-40 6h40m-40 6h40m-40 6h40m-40 6h40m-40 6h40m-40 6h40m-40 6h40" stroke="#c9b098" stroke-width="5"/>
+</g>
+<path d="M716 758c-57 33-118 1-124 43-7 33 81 17 121 47" stroke="#e6c6a6" stroke-width="2" fill="none"/>
+<rect width="800" height="860" filter="url(#grain)" fill="transparent" opacity=".34"/>
+</svg>

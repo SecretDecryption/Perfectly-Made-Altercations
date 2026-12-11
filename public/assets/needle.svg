@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="300" viewBox="0 0 360 300">
+<defs><linearGradient id="paper" x1="0" x2="1" y2="1"><stop stop-color="#eedac3"/><stop offset="1" stop-color="#b69077"/></linearGradient><linearGradient id="g" x1="0" x2="1" y2="1"><stop stop-color="#8a633d"/><stop offset=".4" stop-color="#e8c99a"/><stop offset="1" stop-color="#92704a"/></linearGradient><linearGradient id="r"><stop stop-color="#79434c"/><stop offset=".5" stop-color="#bc8182"/><stop offset="1" stop-color="#75404a"/></linearGradient><pattern id="p" width="6" height="6" patternUnits="userSpaceOnUse"><path d="M0 0h6M0 0v6" stroke="#a58268" stroke-opacity=".22"/></pattern></defs>
+<rect width="360" height="300" fill="url(#paper)"/><rect width="360" height="300" fill="url(#p)"/>
+<path d="M-10 21Q158 4 194 124T370 160V310H-10Z" fill="#e6c5ac"/><path d="M-10 25Q158 8 190 125T370 164" fill="none" stroke="#a88065" stroke-width="1.5" stroke-dasharray="2 4"/>
+<path d="M0 280q60-157 171-82t189 17v85H0Z" fill="url(#r)"/><path d="M0 285q70-145 170-78t190 15" stroke="#e3ad9b" fill="none" stroke-width="2"/>
+<g transform="translate(244 83) rotate(25)"><rect x="-24" y="-45" width="48" height="90" rx="9" fill="url(#r)"/><ellipse cy="-45" rx="29" ry="9" fill="#cba985" stroke="#9f7c5a"/><ellipse cy="45" rx="29" ry="9" fill="#a8805d"/><ellipse cy="-45" rx="9" ry="4" fill="#73503c"/><path d="M-22-35h44m-44 7h44m-44 7h44m-44 7h44m-44 7h44m-44 7h44m-44 7h44m-44 7h44m-44 7h44m-44 7h44m-44 7h44" stroke="#b47a79" stroke-width="3"/></g>
+<path d="M226 126q-36 74-90 23T57 158q-20 42 59 68" fill="none" stroke="#8c4e57" stroke-width="2"/>
+<g transform="translate(105 119) rotate(29)"><path d="M0-62Q-5-57-3-45L0 76 3-45Q5-58 0-62" fill="url(#g)" stroke="#806148" stroke-width=".9"/><ellipse cy="-52" rx="1.2" ry="6" fill="#af8d71"/></g>
+<path d="M93 35q33-22 32 19m-5-6 5 6 4-6" fill="none" stroke="#8c4e57" stroke-width="1.6"/>
+<circle cx="57" cy="58" r="17" fill="#c2a382" stroke="#946c4c" stroke-width="1"/><circle cx="51" cy="53" r="2.7" fill="#8a6347"/><circle cx="63" cy="53" r="2.7" fill="#8a6347"/><circle cx="51" cy="64" r="2.7" fill="#8a6347"/><circle cx="63" cy="64" r="2.7" fill="#8a6347"/>
+</svg>
